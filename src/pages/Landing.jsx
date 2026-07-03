@@ -11,7 +11,7 @@ export default function Landing() {
             Stay updated without the noise.
           </h1>
           <p className="text-muted" style={{ maxWidth: 620, fontSize: 16, margin: 0 }}>
-            CampusPulse turns college notices into clear, relevant updates so students can focus on what matters most.
+            CampusPulse turns college notices into clear, relevant updates so students can focus on what matters most and stay ahead.
           </p>
           <div style={{ width: 300, marginTop: 12 }}><PulseLine animate /></div>
           <div style={{ display: "flex", gap: 12, marginTop: 16, flexWrap: "wrap" }}>
